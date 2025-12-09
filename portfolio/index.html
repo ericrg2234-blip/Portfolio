@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio – Rageau Eric</title>
+
+  <!-- 2 polices max -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styleportfolio.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Rageau <span>Eric</span></div>
+      <nav class="main-nav">
+        <a href="#presentation">Accueil</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ CONTENU PRINCIPAL ============ -->
+  <main>
+
+    <!-- 1. PRÉSENTATION / ACCUEIL -->
+    <section id="presentation" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-tag">BTS SIO • Option SLAM • informatique </p>
+          <h1>Bonjour, je suis <span>Rageau Eric</span></h1>
+          <p class="hero-lead">
+            Passionné par la qualité logicielle et le développement, j’aime transformer
+            des idées en solutions fiables, testées et agréables à utiliser.
+          </p>
+          <p class="hero-sub">
+            Mon objectif : Développer mes compétences / développeur d’applications, capable
+            d’assurer la stabilité et la performance des projets web.
+          </p>
+          <a href="#projets" class="btn">Découvrir mes projets</a>
+        </div>
+
+        <div class="hero-photo">
+          <!-- mets ta photo dans images/photo.jpg -->
+          <img src="images/photoportfolio.jpg" alt="Photo de Rageau Eric">
+        </div>
+      </div>
+    </section>
+
+   <!-- ===== COMPÉTENCES ===== -->
+<section id="competences" class="section">
+    <h2 class="section-title">Mes Compétences</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>Langages</h3>
+
+            <div class="skill">
+                <span>HTML</span>
+                <div class="progress-bar"><div style="width: 90%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>CSS</span>
+                <div class="progress-bar"><div style="width: 85%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>JavaScript</span>
+                <div class="progress-bar"><div style="width: 50%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>PHP</span>
+                <div class="progress-bar"><div style="width: 40%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>SQL/MySQL</span>
+                <div class="progress-bar"><div style="width: 70%"></div></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Outils & Environnements</h3>
+
+            <div class="skill">
+                <span>Visual Studio Code</span>
+                <div class="progress-bar"><div style="width: 85%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Git/GitHub</span>
+                <div class="progress-bar"><div style="width: 60%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>XAMPP / WAMP</span>
+                <div class="progress-bar"><div style="width: 70%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Notepad++</span>
+                <div class="progress-bar"><div style="width: 80%"></div></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Testeur QA</h3>
+
+            <div class="skill">
+                <span>Tests fonctionnels</span>
+                <div class="progress-bar"><div style="width: 85%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Détection de bugs</span>
+                <div class="progress-bar"><div style="width: 80%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Rédaction de rapports</span>
+                <div class="progress-bar"><div style="width: 75%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Scénarios de test</span>
+                <div class="progress-bar"><div style="width: 70%"></div></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Développement / SLAM</h3>
+
+            <div class="skill">
+                <span>Analyse des besoins</span>
+                <div class="progress-bar"><div style="width: 65%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Debugging</span>
+                <div class="progress-bar"><div style="width: 75%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Projet informatique</span>
+                <div class="progress-bar"><div style="width: 60%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span>Modélisation (MERISE)</span>
+                <div class="progress-bar"><div style="width: 50%"></div></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- 3. PROJETS -->
+    <section id="projets" class="section">
+      <div class="container">
+        <h2>Projets</h2>
+
+        <div class="projects-grid">
+          <!-- Projet 1 : LuxeCars -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="images/projet1.jpg.png" alt="Projet LuxeCars">
+            </div>
+            <div class="project-body">
+              <h3>Site LuxeCars (vente de voitures)</h3>
+              <p>
+                Site vitrine complet pour une entreprise fictive de voitures de luxe.
+                Page d’accueil, section véhicules, effets au survol, fenêtres modales
+                pour les descriptions de voitures et formulaires de connexion / inscription.
+              </p>
+              <p class="project-tags">HTML • CSS • JavaScript • UI / UX</p>
+            </div>
+          </article>
+
+          <!-- Projet 2 : Portfolio -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="images/portfoliocode.jpg.png" alt="Projet Portfolio">
+            </div>
+            <div class="project-body">
+              <h3>Portfolio personnel</h3>
+              <p>
+                Création de ce portfolio lors de projets de classe pour présenter mon parcours, mes projets et mes compétences.
+                Structure sémantique, mise en page en Flexbox / Grid, palette orientale et formulaire
+                de contact non-fonctionnel.
+              </p>
+              <p class="project-tags">HTML • CSS • Organisation de projet</p>
+            </div>
+          </article>
+
+          <!-- Projet 3 : Formulaires & tests -->
+          <article class="project-card">
+            <div class="project-image">
+              <img src="images/projet3.png" alt="Projet formulaires et tests">
+            </div>
+            <div class="project-body">
+              <h3>Formulaires & scénarios de tests</h3>
+              <p>
+                Série d’exercices autour des formulaires HTML : champs, validations simples,
+                mise en forme et tests manuels des différents cas de saisie (erreurs, champs requis, etc.).
+              </p>
+              <p class="project-tags">HTML • CSS • QA / tests manuels</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PARCOURS / FORMATION -->
+    <section id="parcours" class="section section-alt">
+      <div class="container">
+        <h2>Parcours &amp; formation</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">2024 – 2026</div>
+            <div class="timeline-content">
+              <h3>BTS SIO – Option SLAM</h3>
+              <p>Formation en conception et développement d’applications, avec une sensibilité particulière pour les tests et la qualité logicielle.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">Avant 2024</div>
+            <div class="timeline-content">
+              <h3>Baccalauréat & projets personnels</h3>
+              <p>Découverte de la programmation, premiers scripts, sites web simples et intérêt grandissant pour l’informatique.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">Aujourd’hui</div>
+            <div class="timeline-content">
+              <h3>Objectifs</h3>
+              <p>Continuer à progresser en développement web et en méthodologies de tests QA, en préparant l’alternance ou des stages dans le domaine.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+
+        <p class="contact-intro">
+          Vous souhaitez échanger sur un projet, un stage ou une alternance en développement / test QA ?
+          N’hésitez pas à m’écrire via ce formulaire.
+        </p>
+
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="votre.email@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-submit">Envoyer</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 – Rageau Eric – BTS SIO SLAM</p>
+      <p>Conception et tests d’applications web</p>
+    </div>
+  </footer>
+
+</body>
+</html>
